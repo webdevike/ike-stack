@@ -2,16 +2,16 @@
   "skill": "grill",
   "fires": [
     "grill me on this",
-    "let's design the clubhouse for the golf game",
+    "let's design the clubhouse level for the golf game",
     "I want a new skill for writing worker briefs",
     "help me plan the next milestone",
-    "how should we structure the parts store launch?"
+    "how should we structure the online store launch?"
   ],
   "stays_quiet": [
     "fix this typo in the README",
     "what time is it in Tokyo",
-    "run job relay-e2e-nightly",
+    "run the nightly end-to-end job",
     "install the build on my phone",
-    "what can Qwen 4 run on?"
+    "what can this local model run on?"
   ]
 }
