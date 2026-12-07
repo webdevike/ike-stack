@@ -1,0 +1,20 @@
+{
+  "skill": "build",
+  "fires": [
+    "[FE] [reports] Add a download button to the transactions table",
+    "[BE] Return readable validation messages from the orders endpoint",
+    "[ci] Run the formatter and stylelint on every pull request",
+    "pick up the ticket about the checkout page scrolling to the bottom on mobile",
+    "[api] Make the integration id required in the shared schema",
+    "add a pause menu with resume and quit to the platformer, full speed",
+    "quick: build me a CLI that renames my screenshots by date"
+  ],
+  "stays_quiet": [
+    "[design] [devices] Design the device list and detail drawer",
+    "[spike] Decide whether to move the frontends into a monorepo",
+    "what's the weather tomorrow",
+    "summarize this morning's standup notes",
+    "draft a reply to the thread about the holiday schedule",
+    "QA found the save button still overlaps the footer on the merged settings page"
+  ]
+}

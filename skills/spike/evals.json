@@ -1,0 +1,18 @@
+{
+  "skill": "spike",
+  "fires": [
+    "[spike] Decide whether the frontends move into one monorepo",
+    "[spike] Evaluate state machine libraries for the checkout flow",
+    "research options for hosting the component library and pick one",
+    "which physics engine should the racing game use? write it up so I can decide",
+    "[spike] Wallet pass updates: push now or later?"
+  ],
+  "stays_quiet": [
+    "[FE] Add the export button to the reports page",
+    "[design] Design the partner settings page",
+    "we decided on option B in standup, go build it",
+    "what's 15% of 240",
+    "fix the flaky login test",
+    "post the demo video to the team channel"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "design",
+  "fires": [
+    "[design] [devices] Design the device list, provision drawer and device detail",
+    "[design] Redesign the balance lookup page",
+    "start the [design] ticket for the rev share config page, I just moved it to In Progress",
+    "mock up a settings screen for the game so I can click around it",
+    "[design] [storefront] New checkout confirmation screen"
+  ],
+  "stays_quiet": [
+    "[FE] Build the access matrix page from the approved design",
+    "[design-system] Consolidate the button variants into one component",
+    "[spike] Pick an icon set for the app",
+    "fix the typo in the onboarding email",
+    "what meetings do I have today",
+    "the modal overlaps the header on mobile after the last merge"
+  ]
+}
