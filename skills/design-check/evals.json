@@ -1,0 +1,17 @@
+{
+  "skill": "design-check",
+  "fires": [
+    "looks good, get this into dev",
+    "the device drawer mock is ready for review, check it",
+    "ship the [design] rev share page behind the flag",
+    "I'm happy with this round, take it to the next level",
+    "check this screen against our design rules before we show the team"
+  ],
+  "stays_quiet": [
+    "make the header a bit darker",
+    "try the table with tighter rows",
+    "[spike] Decide on the date library",
+    "the API returns 500 on empty input",
+    "book a table for two on Friday"
+  ]
+}

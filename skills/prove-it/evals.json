@@ -1,0 +1,17 @@
+{
+  "skill": "prove-it",
+  "fires": [
+    "the build is done, now prove every acceptance point works",
+    "prove it: show me the export button actually downloads the file",
+    "gate 1 for the [FE] filter ticket before review",
+    "show me it works in a real run, not just the tests",
+    "attach proof that the API now returns readable errors"
+  ],
+  "stays_quiet": [
+    "[spike] Decide on the queue library",
+    "design a landing page for the game",
+    "have a different model try to break this change",
+    "QA bounced the ticket, the date picker still resets",
+    "what does this regex do"
+  ]
+}

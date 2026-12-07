@@ -1,0 +1,17 @@
+{
+  "skill": "break-it",
+  "fires": [
+    "prove-it passed, now have another model try to break it",
+    "run gate 2 on the [BE] validation change",
+    "adversarial review of this diff on a different model, only real failures",
+    "attack the new checkout flow before it goes up for review",
+    "try to break the save system on a fresh session"
+  ],
+  "stays_quiet": [
+    "prove the acceptance points with real runs",
+    "[design] Mock the onboarding screens",
+    "rename this variable everywhere",
+    "what's on my calendar tomorrow",
+    "write a changelog entry for the release"
+  ]
+}

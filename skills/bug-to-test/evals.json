@@ -1,0 +1,17 @@
+{
+  "skill": "bug-to-test",
+  "fires": [
+    "QA bounced the ticket: the date filter still resets after refresh",
+    "the merged settings page crashes when the user has no locations",
+    "regression: the export button stopped working after last week's release",
+    "a tester found the score resets when you pause during a cutscene",
+    "Follow-ups from the QA pass: totals are off by one on the last page"
+  ],
+  "stays_quiet": [
+    "[FE] Add a search box to the users list",
+    "[spike] Choose a charting library",
+    "[design] Redesign the empty state for reports",
+    "how many tickets did I close this week",
+    "prove the new endpoint works"
+  ]
+}
