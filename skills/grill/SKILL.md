@@ -10,7 +10,7 @@ Interview Isaac until the plan is shared, then write it down. Nothing gets built
 1. Facts are mine. Look up anything the repo, memory or the web can answer (use a subagent) before asking. Isaac only gets decisions.
 2. Map the decisions as a tree. The frontier is every decision whose prerequisites are settled; a question that depends on another open question waits for a later round.
 3. Decide the obvious myself (common sense, his standing rules, project context) and list each in one line as `Decided: ...`. Only taste, business calls and unknown facts go to him.
-4. Each round: 2+ open decisions = one ask card, one page per question, the legend is the full question ending in "?", 2-4 options, my pick preselected, the tradeoff in the option text. 1 open decision = one plain question with reply chips.
+4. One question per message, in plain conversation (no ask cards): the question, my recommended answer and why, the tradeoff in a sentence. Let him talk it through before moving on; take the frontier in order, most foundational first.
 5. Push back on scope creep: new ideas go to the Parking lot, not this round.
 6. Recompute the frontier after every answer. Stop when it is empty.
 7. Write `SPEC.md` in the project folder (template below) and post a two-line recap in chat. Build nothing until he confirms the spec.
