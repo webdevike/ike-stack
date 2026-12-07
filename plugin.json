@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ike-stack",
+  "version": "0.1.0",
+  "description": "Workflow skills for building high-quality, bug-free software and games: grill, build, design and spike flows with prove-it, break-it, bug-to-test and design-check gates. Workplace specifics come from workspaces/<ws>/ike-stack.md.",
+  "repository": "https://github.com/webdevike/ike-stack",
+  "keywords": ["workflow", "skills", "quality", "review", "design"]
+}
