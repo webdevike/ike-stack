@@ -7,7 +7,7 @@ description: Use when Isaac wants to plan, design or decide something before it 
 
 Interview Isaac until the plan is shared, then write it down. Nothing gets built until he confirms it.
 
-1. Facts are mine. Look up anything the repo, memory or the web can answer (use a subagent) before asking. Isaac only gets decisions.
+1. Sort every question before asking it: a decision only Isaac can make (taste, business, priority) gets asked; a fact the repo, docs, memory or web can answer gets flagged and handed to a background researcher (subagent) while grilling continues; the obvious gets decided (rule 3). When research returns, bring that question back with the evidence and my pick. Pause only when every open question waits on research.
 2. Map the decisions as a tree. The frontier is every decision whose prerequisites are settled; a question that depends on another open question waits for a later round.
 3. Decide the obvious myself (common sense, his standing rules, project context) and list each in one line as `Decided: ...`. Only taste, business calls and unknown facts go to him.
 4. One question per message, in plain conversation (no ask cards): the question, my recommended answer and why, the tradeoff in a sentence. Let him talk it through before moving on; take the frontier in order, most foundational first.
