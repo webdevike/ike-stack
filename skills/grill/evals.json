@@ -1,0 +1,17 @@
+{
+  "skill": "grill",
+  "fires": [
+    "grill me on this",
+    "let's design the clubhouse for the golf game",
+    "I want a new skill for writing worker briefs",
+    "help me plan the next milestone",
+    "how should we structure the parts store launch?"
+  ],
+  "stays_quiet": [
+    "fix this typo in the README",
+    "what time is it in Tokyo",
+    "run job relay-e2e-nightly",
+    "install the build on my phone",
+    "what can Qwen 4 run on?"
+  ]
+}
