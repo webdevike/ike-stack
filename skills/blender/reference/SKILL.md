@@ -30,3 +30,11 @@ Keep a supplied front as the master. Use side views to resolve depth, rear views
 
 - The tolerance is a fraction of full height. Choose it for the source precision. Exit 1 means review the reported drift or insufficient landmarks. Regenerate an unreliable view if needed or restrict it to specific qualitative decisions. Never stretch a view to force a pass. A height match cannot validate depth or identity.
 - Save the images, coordinates, deviations, rejected details and trusted uses with the project. Distinguish observed features from generated hypotheses. Pass the evidence to `skill://analyze` for component targets. Keep the original as the audit baseline unless the user adopts a redesign.
+
+## Check what the turnaround can actually constrain
+
+Normalize each panel by one shared length. Cross-check horizontal spans such as fingertip distance, brim width and sole spacing between parallel front and rear views. Matching heights alone can hide a compressed rear panel. Preserve conflicts explicitly. A profile can show depth but a hand pointed toward the camera cannot establish finger gaps. For ambiguous features request or produce the smallest useful study, such as a palm view, an ear in three-quarter view or a smile in profile. Mark generated views as inferred.
+
+Collect a labeled crop or exact crop coordinates per important feature with a margin for neighbors. Include angles that reveal partial features, such as a lid line behind a nose under a brim. Keep observed marks separate from interpretations and invented hidden anatomy.
+
+For a fresh benchmark, use only the frozen reference packet and brief during this step. Keep previous analyses, candidate images, generators, measurements and results sealed until scoring. Follow the [trial protocol](../audit/references/trials.md).

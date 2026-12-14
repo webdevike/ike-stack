@@ -25,3 +25,15 @@ Use [the audit guide](references/audit.md) and scripts/audit.py in an isolated B
 Review front, side, rear, low and close views. Look for floaters, intrusive joins, fused digits, openings, gaps, folds, silhouettes and shading defects. Check both visible fraction and reference placement. A star can be entirely visible in the wrong position or correctly placed and mostly hidden. Avoid treating intentional overlap as a defect. Confirm geometry warnings visually. Distinguish projection uncertainty from a measured mesh intersection.
 
 Store the profile, measurements and evidence beside the project. Record which issues remain, why false positives were dismissed and which new checks should persist. On later iterations rerun the profile and add one targeted check for each verified recurring issue. Retain thresholds unless new reference evidence or user direction justifies a change. Report regressions and unresolved issues before claiming improvements.
+
+## Report coverage per angle
+
+List every reference view as measured, visually reviewed, conflicted or unavailable. Run a separate registered projection for each usable angle with its own targets. Extra renders in `views` are visual evidence only. A clean front check cannot establish profile or rear fidelity. Identify which results come from fitting samples and which are independent. Flag contradictions separately from confirmed model defects.
+
+Use the [projection and detail checks](references/audit.md#projection-and-detail-checks) to compare visible grouped bounds and relative landmarks. Check the seams where assemblies meet, including the back of the head, and inspect any features visible through other surfaces. For faces, check the opening and rim separately, compare lip depth to adjacent tissue, and probe ear bowl versus rim. Inspect negative space between fingers from the palm and back. Record where the gaps begin, how wide they become, and whether smoothing changed them. Verify projected overlaps in a second angle before diagnosing fused geometry. Include unresolved visual findings even when scripted checks are clean.
+
+Close each part study with separate findings for isolated form, attachment, intended visibility by angle and assembled appearance. Include small cues visible only in profile. A part missing from the scene cannot be discovered by measuring existing meshes alone. Compare against the reference inventory and record missing features explicitly.
+
+## Benchmark mode
+
+For fresh skill trials, use the [trial protocol](references/trials.md). Keep baseline evidence out of the build. Compare every candidate with the same frozen checks, plus a separate exploratory review. Carry a reference-first cue list into the profile. Treat outstanding visual checks as incomplete even if numeric checks pass.

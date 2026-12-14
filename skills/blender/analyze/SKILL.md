@@ -27,3 +27,13 @@ Use the [audit profile format](../audit/references/audit.md) if the audit skill 
 Record visible boxes separately from inferred full dimensions. Sample edges at multiple positions along curves. For important motifs, preserve projected masks and tip locations. Inspect any color segmentation at material boundaries. Define expected contacts, forbidden crossings, visibility thresholds and diagnostic views before seeing the new model. Carry previous targets forward by semantic name.
 
 For a construction request, pass the component plan and profile to `skill://model`. Include an explicit list of geometry that must remain unchanged.
+
+## Plan independent views
+
+For each supplied angle, record the camera direction in subject coordinates, registration, trusted dimensions, conflicts and which features are hidden. Prepare a separate audit profile per calibrated view. Use relative offsets such as nose tip versus brim, lip versus chin and ear versus shoulder to reduce crop sensitivity. Check profile garment curves and rear seam and nape heights. Preserve a few independent checks outside the landmarks used for fitting.
+
+Separate a feature's outline from its internal structure. Map the mouth opening, lip, teeth, tongue and beard interface, the ear rim and bowl, and each finger cleft when visible. Define a viewing angle and depth or spacing test for each consequential uncertainty. Document qualitative judgments where the art does not specify a dimension.
+
+For characters, use [part studies](references/parts.md) to break each important feature into forms, interfaces and an independent acceptance test. Check every angle for small visible marks before classifying a feature as absent.
+
+For a fresh benchmark, use only the frozen reference packet and brief during this step. Keep previous analyses, candidate images, generators, measurements and results sealed until scoring. Follow the [trial protocol](../audit/references/trials.md).

@@ -27,3 +27,15 @@ Run procedural builds in a fresh Blender process with explicit imports. Reopen t
 Run `skill://audit` on the assembled version. Compare against the reference and previous run. Fix confirmed defects within scope, then rerun the full checks after neighboring geometry changes. For example, moving the brim can hide a star even when every star remains attached. Preserve prior measurements and record any new acceptance test.
 
 Deliver the editable asset and evidence of the checks. Distinguish a visual prototype from a rigged game asset. State which views, topology, materials or rigging remain unverified.
+
+## Inspect transitions at working scale
+
+For stylized faces, inspect how the lip flows into the cheek or beard in profile. Form the intended mouth recess and seat teeth and tongue within it. Check that the expression survives from both front and oblique angles. If an ear has a hollow, shape the bowl and surrounding rim together and inspect grazing light for applied discs. Preserve intentional graphic treatments.
+
+For hands, plan the base of each finger gap from a palm study or the intended gesture. Inspect the palm, back and fingertip views before and after smoothing or remeshing. If the web runs too far toward the tips, narrow or shorten the palm overlap and rebuild the valleys between digits. Keep the natural web at their roots. Check the thumb separately. After changing depth or spacing, rerun all affected projections and the full assembly checks.
+
+Build from the individual part studies. For difficult forms, iterate on the part and immediate neighbors under locked cameras before committing to a full rebuild. Compare candidate shapes at close and gameplay scale. Preserve a partially revealed feature in the intended view and maintain its occlusion in other views.
+
+## Fresh skill trials
+
+When the user is benchmarking the skills, follow the [trial protocol](../audit/references/trials.md). This mode overrides the usual reuse of earlier implementations, reviews and geometry. Use prior models only after the candidate is frozen for evaluation and placement.

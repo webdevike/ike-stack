@@ -5,7 +5,10 @@
     "Did the nose detach in this Blender revision?",
     "Compare the assembled character with the approved version for regressions.",
     "Inspect the robe and sleeves from underneath and report issues only.",
-    "After building the model, verify the silhouette and attachment points."
+    "After building the model, verify the silhouette and attachment points.",
+    "Check if the finger gaps are real mesh separation or just overlap.",
+    "Compare the model against the side and back panels and list unverified features.",
+    "Score this frozen modeling trial without fixing it."
   ],
   "stays_quiet": [
     "Plan parts for a Blender character from artwork before any geometry exists.",
