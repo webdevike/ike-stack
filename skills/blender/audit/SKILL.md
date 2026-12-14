@@ -37,3 +37,7 @@ Close each part study with separate findings for isolated form, attachment, inte
 ## Benchmark mode
 
 For fresh skill trials, use the [trial protocol](references/trials.md). Keep baseline evidence out of the build. Compare every candidate with the same frozen checks, plus a separate exploratory review. Carry a reference-first cue list into the profile. Treat outstanding visual checks as incomplete even if numeric checks pass.
+
+## Compare checkpoints
+
+For scripted builds run [toolkit check](../tools/README.md) against each current-build lock and all accepted checkpoints for that view. Reopen the actual saved candidate. Read result.json and inspect the measured overlay. Check missing samples, individual error increases, assembly means, occlusion, depth probe ownership, contacts and contour counts. Confirm self-crossings visually. Record remaining visual cues and reject or justify regressions per component before promotion. Never use a better average to clear a failing part. In trials keep these internal checks separate from the frozen evaluator. Report any measurement that relies on non-equivalent mesh groupings.

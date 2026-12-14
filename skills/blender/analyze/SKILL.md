@@ -37,3 +37,7 @@ Separate a feature's outline from its internal structure. Map the mouth opening,
 For characters, use [part studies](references/parts.md) to break each important feature into forms, interfaces and an independent acceptance test. Check every angle for small visible marks before classifying a feature as absent.
 
 For a fresh benchmark, use only the frozen reference packet and brief during this step. Keep previous analyses, candidate images, generators, measurements and results sealed until scoring. Follow the [trial protocol](../audit/references/trials.md).
+
+## Freeze the blueprint before construction
+
+For scripted builds use the [shared toolkit](../tools/README.md) lock step. Require a machine-readable profile and inspect its target overlay for each reliable contour view. Boxes alone cannot validate curvature. Trace each major visible boundary including garment openings, bands, fasteners and overlapping accessories at endpoints, transitions and intermediate stations. Measure the correct semantic union for multi-piece edges. Keep gaps, supporting surfaces and interior seams separate. Include visibility minima, forbidden contacts and expected probe owners. Record unsupported measurements explicitly. Choose absolute tolerance and regression slack from source precision. Reserve independent stations for verification. Pass the locks to model and audit.

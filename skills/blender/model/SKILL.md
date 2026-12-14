@@ -39,3 +39,7 @@ Build from the individual part studies. For difficult forms, iterate on the part
 ## Fresh skill trials
 
 When the user is benchmarking the skills, follow the [trial protocol](../audit/references/trials.md). This mode overrides the usual reuse of earlier implementations, reviews and geometry. Use prior models only after the candidate is frozen for evaluation and placement.
+
+## Keep improvements through construction
+
+For scripted builds follow the [shared toolkit](../tools/README.md). Drive profiles from registered reference curves. Verify silhouettes at blockout before detailing. Check each assembly in isolation and in context. Use surface_fit on shaped supports and inspect self-crossings at bends and folds. Confirm negative space and partial occlusion per view. Save the first complete build before corrective feedback. Run audit and toolkit check for each locked view on that build and after every revision. Read every regression, including local losses hidden by a better overall score. Preserve the best accepted state of each assembly within this build. Revert harmful edits or record the explicit tradeoff. Stay within the trial budget and freeze the chosen complete candidate. Fresh trials start with new locks derived only from supplied art.

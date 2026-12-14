@@ -38,3 +38,7 @@ Normalize each panel by one shared length. Cross-check horizontal spans such as 
 Collect a labeled crop or exact crop coordinates per important feature with a margin for neighbors. Include angles that reveal partial features, such as a lid line behind a nose under a brim. Keep observed marks separate from interpretations and invented hidden anatomy.
 
 For a fresh benchmark, use only the frozen reference packet and brief during this step. Keep previous analyses, candidate images, generators, measurements and results sealed until scoring. Follow the [trial protocol](../audit/references/trials.md).
+
+## Shared registration
+
+When scripting is allowed, run the [shared toolkit](../tools/README.md) register step for multi-view input. Include horizontal spans for comparable panels, archive the report and mark conflicting measurements as restricted. Hand off a source image per measured frame, exact pixel dimensions, landmarks, panel offsets, scale, trusted axes and uncertainty. In benchmark mode use only the supplied packet.
