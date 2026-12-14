@@ -12,6 +12,11 @@ Isaac's own skill pack, built one skill at a time from ideas in pstack (Cursor),
 | `break-it` | gate 2 | Fresh session on a different model attacks the change; only demonstrated failures count. |
 | `bug-to-test` | gate 3 | An escaped bug's fix ships with a test, lint rule or type that would have caught it. |
 | `design-check` | step | On design escalation: UI bugs, continuity, tone, design-system rules, UX, language; failures say what, why, where and a fix. |
+| [`blender-reference-analysis`](skills/blender/blender-reference-analysis/SKILL.md) | step | Register reference views and define parts, proportions and acceptance checks. |
+| [`blender-modeling`](skills/blender/blender-modeling/SKILL.md) | flow | Build editable geometry by assembly, then review and refine the complete asset. |
+| [`blender-reference-audit`](skills/blender/blender-reference-audit/SKILL.md) | gate | Measure visibility, surface contacts and silhouette changes across versions. |
+
+The three Blender skills live under `skills/blender/<name>/`. For installations that use one symlink per skill, link each child directory individually. Start with `blender-modeling` for a full build. The [audit guide](skills/blender/blender-reference-audit/references/audit.md) covers the Blender scripts and project profiles.
 
 Flows are started by an assistant from conversation or a ticket title, not typed as commands. They read `workspaces/<ws>/ike-stack.md` (template: `templates/workspace-ike-stack.md`) for the tracker, routing, models, proof, quality bar, workplace steps, QA owner and standup. Spec: `flows/SPEC.md`.
 

@@ -1,0 +1,17 @@
+{
+  "skill": "blender-reference-audit",
+  "fires": [
+    "Check whether the new brim hides any stars in the reference view.",
+    "Did the nose detach in this Blender revision?",
+    "Compare the assembled character with the approved version for regressions.",
+    "Inspect the robe and sleeves from underneath and report issues only.",
+    "After building the model, verify the silhouette and attachment points."
+  ],
+  "stays_quiet": [
+    "Plan parts for a Blender character from artwork before any geometry exists.",
+    "Explain how to navigate Blender.",
+    "Audit our cloud access permissions.",
+    "Write a shader tutorial.",
+    "Generate a concept image with different hat colors."
+  ]
+}

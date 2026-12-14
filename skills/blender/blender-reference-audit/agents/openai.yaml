@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Reference Audit"
+  short_description: "Check Blender models against references and prior versions"
+  default_prompt: "Use $blender-reference-audit to audit the full Blender asset against its references and compare with the previous iteration."

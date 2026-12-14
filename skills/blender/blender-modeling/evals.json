@@ -1,0 +1,17 @@
+{
+  "skill": "blender-modeling",
+  "fires": [
+    "Model this stylized wizard in Blender from the supplied concept art.",
+    "Create a new Blender version to the right and keep the first one in place.",
+    "Rebuild the leather flap as a continuous folded surface.",
+    "Turn the component plan into editable Blender geometry.",
+    "Fix the clipped hat decorations and check the assembled character."
+  ],
+  "stays_quiet": [
+    "Only review the existing model for problems.",
+    "Measure the reference without creating geometry.",
+    "Draw me a concept image of a wizard.",
+    "What does proportional editing do?",
+    "Debug the Godot inventory code."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "skill": "blender-reference-analysis",
+  "fires": [
+    "Break these front and side drawings into Blender components and dimensions.",
+    "Before modeling this character, work out how the belt and pouch fit together.",
+    "Use this boot close-up to refine the part plan for the whole Blender character.",
+    "Register these reference views and flag conflicting proportions.",
+    "Measure the decorations in this image for a Blender audit profile."
+  ],
+  "stays_quiet": [
+    "Compare the two saved Blender meshes for non-manifold edges.",
+    "Render the current scene at 1080p.",
+    "Write a backstory for the character in this image.",
+    "Analyze the visual hierarchy of this checkout screen.",
+    "How do I select an edge loop in Blender?"
+  ]
+}
