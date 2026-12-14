@@ -28,3 +28,51 @@ python3 tools/toolkit.py check lock-front next-audit next.blend next-check first
 Append all previously accepted checkpoint directories for that view, including the current baseline. Compare the best observed error for each measurement. Keep the immediate predecessor separately for diagnosis if rejected. Each new directory saves candidate.blend, result.json and overlay.svg (cyan targets, pink measurements). A missing pink point is a missing measurement. Never auto-promote. Exit 1 with a completed report requires review. Exceptions or absent reports indicate invalid inputs. Exit 0 still requires visual inspection. Preserve accepted files, document decisions and restore the last accepted candidate if a revision introduces an unresolved regression. When no version meets every constraint record tradeoffs and missing evidence. Respect any trial budget.
 
 Inside Blender import surface_fit from this directory. Build `tree=surface_fit.surface(support_objects, bpy.context.evaluated_depsgraph_get())` after updating the view layer. Call `surface_fit.fit(tree, origins, direction, offset)` with world-space rays across the footprint. Positive offsets lift toward the ray origin. A miss raises ValueError. Rebuild the tree after edits. Check `surface_fit.self_crossings(obj, depsgraph)` for nonadjacent face pairs. Inspect results visually, especially coplanar contacts. This does not detect all adjacent folds or containment. Regular audit supplies part intersections, landmarks, topology and visibility.
+
+## Visibility and acceptance
+
+Use alongside contour checks. This gate tests absolute visibility even on a first build. It needs Blender on PATH (or BLENDER set to its executable), an opaque mesh collection, and the complete sibling audit and reference skills. For UI-only work do the same coverage review manually and mark automated checks unavailable.
+
+Before construction, derive inventory from the artwork, independently of the scene object list. Define a project plan like this minimal example. Scale thresholds and framing to the source. Use separate features for independently important details. Do not reuse this example as an asset specification.
+
+```json
+{
+  "frame":{"size":[1000,1000],"anchor":[500,900],"pixels_per_unit":100},
+  "binding":{"collection":"Asset","prefix":"Asset ","origin":[0,0,0]},
+  "step":15,
+  "views":{"0":"Approved front","90":"Supplied profile","270":"Inferred mirror"},
+  "advisory":[270],
+  "inventory":["body","vent"],
+  "features":{
+    "body":{"parts":["Shell","Trim"],"expect":{"0":"visible","90":"visible","270":"visible"}},
+    "vent":{"parts":["Grille"],"expect":{"0":"hidden","90":"partial","270":"observe"}}
+  },
+  "thresholds":{"visible":30,"partial":6,"hidden":1,"jump":0.45},
+  "require":[["Grille","Shell"]],
+  "avoid":[],
+  "reviews":["Inspect vent depth in section and at adjacent angles"]
+}
+```
+
+- Degrees rotate the camera from −Y toward +X around Z. Use a step dividing 360, normally 15°. Include every reference angle on the grid. Keep other elevations, palm views and angled close-ups in the regular audit. Register the framing to fit the full orbit. Cropping invalidates evidence.
+- Declare one state per feature per named view. Visible and partial set minimum visible pixel counts. Hidden sets a maximum. Partial tests presence only. If silhouette extent matters check the registered mask separately. Observe tracks unknowns without assigning a target. A feature needs a positive test somewhere and a definite test in a governing view. Explain exceptions and review the inventory against the art. No program can detect an omission from both lists.
+- Bind part names after removing the prefix and applying optional binding aliases. Grouped visible pixels are disjoint. The change signal divides visible pixels by summed isolated areas, which can overlap. A large change between neighboring angles (including wraparound) queues review. It may be natural occlusion. The blockers are nearest visible surfaces, not a proof of a physical intersection. Avoid and require use mesh surface crossings, which do not detect full containment or prove attachment.
+- Keep source assumptions, the inventory and tolerances fixed. Use a new lock and repeat comparisons for any justified revision. Never feed private evaluation targets or earlier candidate evidence to an isolated builder.
+
+Run from skills/blender. Lock before modeling. Use a fresh scan directory and result file each time. Keep the same lock through the build.
+
+```sh
+python3 tools/coverage.py plan.json plan.lock.json
+python3 tools/visibility.py plan.json asset.blend scan --jobs 2
+python3 tools/acceptance.py plan.json plan.lock.json asset.blend scan decision.json
+```
+
+Inspect decision.json even on nonzero exit. Each sample contains an orbit.png render, nearest-owner buffer, profile and metrics. Compare the expected marks, front and both sides with the art. Check oblique views, cross sections, cavities, contact and seams. For each pending item retain the exact task string as a key. Create review.json containing the model and plan digests from decision.json plus a decisions object. Each value has a verdict of pass or fail and a nonempty evidence string identifying the view or measurement. Never copy decisions between builds.
+
+```sh
+python3 tools/acceptance.py plan.json plan.lock.json asset.blend scan reviewed.json --review review.json
+```
+
+Only pass exits zero. Fail blocks promotion. Incomplete means missing or invalid evidence. Review means a human or model judgment is outstanding. A CLI exception also blocks promotion. Review cannot override failures. This gate is necessary alongside the separate registered contour, topology, material and regression reviews. If a trial ends before repair, preserve the measured candidate with its actual verdict.
+
+Run `python3 -B tools/test_acceptance.py` and `python3 -B tools/test_toolkit.py` for the synthetic controls.

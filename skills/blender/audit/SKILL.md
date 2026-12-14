@@ -41,3 +41,7 @@ For fresh skill trials, use the [trial protocol](references/trials.md). Keep bas
 ## Compare checkpoints
 
 For scripted builds run [toolkit check](../tools/README.md) against each current-build lock and all accepted checkpoints for that view. Reopen the actual saved candidate. Read result.json and inspect the measured overlay. Check missing samples, individual error increases, assembly means, occlusion, depth probe ownership, contacts and contour counts. Confirm self-crossings visually. Record remaining visual cues and reject or justify regressions per component before promotion. Never use a better average to clear a failing part. In trials keep these internal checks separate from the frozen evaluator. Report any measurement that relies on non-equivalent mesh groupings.
+
+## Enforce the release decision
+
+Run the [coverage, visibility and acceptance workflow](../tools/README.md#visibility-and-acceptance) separately from relative regression checks. Verify inventory completeness against the original art before trusting the coverage lock. Inspect both profiles, all required hidden features, adjacent angle changes and the indicated blocking surfaces. Inspect actual cross sections and oblique views for attachment and volume. Bind visual decisions to the model and plan hashes. Treat missing data as incomplete. A clean change report cannot clear an absolute failure. Require both workflows and completed visual checks before declaring readiness. In frozen trials report any failure and keep the scored bytes unchanged.

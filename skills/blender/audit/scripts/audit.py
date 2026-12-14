@@ -31,7 +31,15 @@ aliases=v.get('aliases',{})
 def key(o):return aliases.get(o.name.removeprefix(v.get('prefix','')),o.name.removeprefix(v.get('prefix','')))
 # Project a copy of each vertex into camera coordinates. Keep world measurements intact.
 projection=cfg.get('projection','front')
-right={'front':(1,0,0),'back':(-1,0,0),'fromX':(0,1,0),'fromMinusX':(0,-1,0),'top':(1,0,0)}[projection]
+if 'azimuth' in cfg:
+    angle=cfg['azimuth']
+    if projection!='orbit' or not 0<=angle<360:
+        raise ValueError('Use projection orbit and azimuth in [0,360)')
+    # Snap cardinal axes to keep registered profile projections exact.
+    radians=np.deg2rad(angle)
+    right=(round(float(np.cos(radians)),12),round(float(np.sin(radians)),12),0)
+else:
+    right={'front':(1,0,0),'back':(-1,0,0),'fromX':(0,1,0),'fromMinusX':(0,-1,0),'top':(1,0,0)}[projection]
 basis=Matrix((right,(-right[1],right[0],0),(0,0,1)))
 if projection=='top':basis=Matrix(((1,0,0),(0,0,-1),(0,1,0)))
 parts={}; data={}; warnings=[]
@@ -237,6 +245,8 @@ cues=cfg.get('visual_cues',[])
 if not isinstance(cues,list) or any(not isinstance(c,str) or not c.strip() for c in cues):
     raise ValueError('visual_cues must be a list of nonempty strings')
 report=dict(visual_cues=cues,sections=sections,probes=probes,projection=projection,landmarks=landmarks,samples=samples,groups=islands,version=args.version,previous=previous,frame=[W,H,cx,cy,unit],source_sha256=hashlib.sha256(Path(args.model).read_bytes()).hexdigest(),parts=data,checks=warnings)
+if 'azimuth' in cfg:
+    report['azimuth']=angle
 (out/'profile.json').write_text(json.dumps(cfg,indent=2))
 (out/'metrics.json').write_text(json.dumps(report,indent=2))
 print(len(parts),'meshes',warnings)
