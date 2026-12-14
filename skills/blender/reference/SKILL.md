@@ -1,0 +1,32 @@
+---
+name: reference
+description: Create or improve modeling reference sheets for Blender from a brief, concept image or existing asset. Use for consistent turnarounds, missing views and accessory studies before modeling. Use analyze to measure an existing set of images.
+---
+
+# Reference
+
+## Lock the design
+
+Identify the authoritative image or design brief, intended style, pose, exclusions, and which decisions need another angle. Preserve supplied originals. Record distinctive asymmetries in subject coordinates, counts, color boundaries and attachment order. For revisions, carry forward accepted decisions and unresolved questions. A previous model can reveal a problem but may repeat the same mistake in a new render.
+
+## Produce the missing evidence
+
+Use supplied views first. When image generation is appropriate, feed the approved design directly to the image tool for each study. When documenting existing geometry, render orthographic views of an isolated copy. If neither is available, give the missing shot list and prompt, and flag unresolved dimensions.
+
+Adapt this brief to the asset.
+
+> Show the same [subject] from [views], in [pose] at matching scale, orthographic with parallel projection. Align ground and top, leave padding between complete silhouettes, use neutral diffuse lighting and a plain contrasting field. Preserve [features] and [subject-side placement]. Exclude [unwanted elements]. No redesign or text. In a separate detail area show [part] at [angle] revealing [joint, fold or opening].
+
+Keep a supplied front as the master. Use side views to resolve depth, rear views for concealed construction, and oblique views for layer order. Give enlarged details their own scale. Request only views that resolve a modeling decision.
+
+## Check before handoff
+
+- Check orientation, count, handedness, pose, occlusion and invented seams visually. A mirror reversal is easy to miss when a character turns around.
+- Record top and floor in pixels with Y down, then at least three independent shared heights such as cuff center, belt center and boot rim. Choose equivalent landmarks clear of perspective and overlapping parts. Run `python3 scripts/check_views.py views.json` with the master first. Example input follows.
+
+  ```json
+  {"tolerance":0.025,"views":{"front":{"top":10,"floor":410,"belt":300,"cuff":230,"boot":370},"rear":{"top":0,"floor":800,"belt":580,"cuff":440,"boot":720}}}
+  ```
+
+- The tolerance is a fraction of full height. Choose it for the source precision. Exit 1 means review the reported drift or insufficient landmarks. Regenerate an unreliable view if needed or restrict it to specific qualitative decisions. Never stretch a view to force a pass. A height match cannot validate depth or identity.
+- Save the images, coordinates, deviations, rejected details and trusted uses with the project. Distinguish observed features from generated hypotheses. Pass the evidence to `skill://analyze` for component targets. Keep the original as the audit baseline unless the user adopts a redesign.

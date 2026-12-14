@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference"
+  short_description: "Create and check Blender modeling reference sheets"
+  default_prompt: "Use $reference to prepare consistent Blender turnaround views and accessory studies from this design."

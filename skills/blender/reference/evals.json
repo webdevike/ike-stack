@@ -1,0 +1,5 @@
+{
+  "skill": "reference",
+  "fires": ["Make a modeling turnaround from this sketch.", "Create missing side and back views for my Blender character.", "Prepare a detail sheet showing how this bag attaches to the belt."],
+  "stays_quiet": ["Measure these existing drawings.", "Audit a mesh for intersections.", "Model a sphere in Blender."]
+}
