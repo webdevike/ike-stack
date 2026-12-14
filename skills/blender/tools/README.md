@@ -116,3 +116,55 @@ python3 -B test_anatomy.py
 ```
 
 The standalone command collects evidence even when anatomy fails. Read report.status or use acceptance.py for the release decision.
+
+## Component protection
+
+Use these commands for scripted promotion. The orbit decision is one input. Only a successful promotion decision authorizes release. A failed or incomplete build can be archived for comparison. Never advance the accepted model on a failed run.
+
+1. Freeze a contract per task, art revision, pose and measurement procedure. Use a stable semantic mesh alias per source. Match the orbit frame and step exactly. Include every measured contour view. The following fragment shows the JSON structure with illustrative values.
+
+```json
+{
+  "scope":"character A / pose 1 / registration 1",
+  "frame":{"size":[800,800],"anchor":[400,760],"pixels_per_unit":120},
+  "step":15,
+  "views":["front"],
+  "rules":{
+    "opening":{"component":"face","source":["pixels",90,"Interior"],"range":[40,120,160]},
+    "seam":{"component":"hat","source":["pixels",180,"Head"],"range":[0,0,0]},
+    "support":{"component":"face","source":["contact","Teeth","Interior"],"range":[1,1,1]},
+    "web":{"component":"hand","source":["free","Hand L","thumb","index"],"gap":0,"samples":96,"range":[0.3,0.6,1]}
+  }
+}
+```
+
+Ranges give the hard minimum, target and hard maximum. Inside the bounds, increasing absolute distance from the target is a regression against a protected record. Choose targets from design intent. Pixel area alone cannot verify shape. Use a rear head test only when the entire head mesh should be concealed. Pair visible area with registered silhouettes and explicit visual tasks. Contacts are mesh surface intersections. Free fractions use the same section protocol and reviewed guide placements. Changing registration, aliases' physical meaning or sampling procedure requires recalibration.
+
+```sh
+python3 constraints.py spec.json front.png contract.json
+python3 baseline.py contract.json initial.json
+python3 checkpoint.py capture manifest.json contract.json first
+python3 checkpoint.py restore first hand.py restored
+python3 promotion.py contract.json initial.json first/checkpoint.json decision.json
+```
+
+2. Initialize once, then use the last verified baseline for that contract. Archive its digest before starting. Paths in a capture manifest are relative to the manifest. Provide a generator file per independently restorable assembly, plus orchestration and shared dependencies. A monolithic generator supports only whole-file restore. All output paths must be fresh.
+
+```json
+{
+  "revision":0, "model":"model.blend", "plan":"plan.json", "lock":"plan.lock.json",
+  "scan":"scan", "review":"review.json", "checks":{"front":"check-front"},
+  "sources":{"build.py":"build.py","hand.py":"components/hand.py"}
+}
+```
+
+For revisions increment revision and add a parent path to the preceding checkpoint.json. Compare toolkit check against every earlier local check for each view, including rejected revisions. Capture reruns absolute acceptance against locked scan evidence. The optional review file is the orbit review. Preserve saved models, scans, registration locks and checks alongside snapshots. Verify any restored source in a new staging build.
+
+3. For each release supply a JSON review containing checkpoint and baseline SHA-256 file hashes, an approved map from every rule to concrete visual evidence, and a views map with evidence for every contour overlay. Sign off only after resolving every visual cue. Missing approvals block release. Provide earlier local checkpoints in chronological order. First builds omit --previous. An exception or nonzero exit blocks release.
+
+```sh
+python3 promotion.py contract.json initial.json second/checkpoint.json result.json --previous first/checkpoint.json --review signoff.json --promote next.json
+python3 baseline.py contract.json retained.json --retain initial.json second/checkpoint.json part-review.json
+```
+
+The two commands illustrate alternative outcomes. Only a passing release can write next.json. To protect an individually verified measurement from a failed trial, use the second command with the checkpoint digest and only the approved subset of evidence. Inspect the specific part in isolation and assembly before retaining it. This preserves the accepted model and only improves individual records. Never use a partial approval as release sign-off. Use a separate private contract with `"evaluation": true` for cross-trial comparison. Pass `--local path/to/local-decision.json` to promotion.py and reuse the same local contour results in the evaluator manifest. The evaluator checks local success, model identity and contour fingerprints. Keep both trial-local and independent evaluator decisions and require both to pass.

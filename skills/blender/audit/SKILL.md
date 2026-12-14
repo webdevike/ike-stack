@@ -40,7 +40,7 @@ For fresh skill trials, use the [trial protocol](references/trials.md). Keep bas
 
 ## Compare checkpoints
 
-For scripted builds run [toolkit check](../tools/README.md) against each current-build lock and all accepted checkpoints for that view. Reopen the actual saved candidate. Read result.json and inspect the measured overlay. Check missing samples, individual error increases, assembly means, occlusion, depth probe ownership, contacts and contour counts. Confirm self-crossings visually. Record remaining visual cues and reject or justify regressions per component before promotion. Never use a better average to clear a failing part. In trials keep these internal checks separate from the frozen evaluator. Report any measurement that relies on non-equivalent mesh groupings.
+For scripted builds run [toolkit check](../tools/README.md) against each current-build lock and all accepted checkpoints for that view. Reopen the actual saved candidate. Read result.json and inspect the measured overlay. Check missing samples, individual error increases, assembly means, occlusion, depth probe ownership, contacts and contour counts. Confirm self-crossings visually. Record remaining visual cues and reject any regression outside the locked tolerances before promotion. Never use a better average to clear a failing part. In trials keep these internal checks separate from the frozen evaluator. Report any measurement that relies on non-equivalent mesh groupings.
 
 ## Enforce the release decision
 
@@ -49,3 +49,7 @@ Run the [coverage, visibility and acceptance workflow](../tools/README.md#visibi
 ## Verify each hand
 
 Reconcile all hands and intended digits with the original art and the [anatomy.py profiles](../tools/README.md#hand-anatomy). Missing eligible hands or pairs make the audit incomplete even on legacy plans. Verify scan/anatomy.json through acceptance.py and report continuous free fraction versus target for every pair. Check thumb/index separately even when every fingertip is visible. Review contour membership, web depth, joints, taper and thumb opposition in palm, back, end and oblique views with the cuff present. Inspect shared sections before interpreting widths. Record unsupported poses for manual section review. Never promote a model on an aggregate peak count.
+
+## Block regressions
+
+Use [component protection](../tools/README.md#component-protection) as the final release gate. Reconcile the locked rule inventory with the reference and last verified baseline. Run promotion.py with every local checkpoint, visual evidence, absolute acceptance and all locked contour results. No average, visual waiver or budget limit can clear an unresolved failure. Inspect the tongue inside the lip from low and oblique angles, expression in both profiles and exposed head surfaces around the entire hat seam where applicable. A failed trial can contribute individually reviewed measurement records via baseline.py. Preserve the previous accepted model and keep private baseline values out of fresh builder contexts.

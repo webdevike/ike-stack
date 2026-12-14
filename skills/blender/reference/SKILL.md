@@ -50,3 +50,7 @@ Use the [coverage, visibility and acceptance workflow](../tools/README.md#visibi
 ## Record hand intent
 
 For each hand prepare the [anatomy.py inputs](../tools/README.md#hand-anatomy). Identify digits in web order, the thumb base and direction, first web depth, joints, tip order and intended contact. Seek registered palm, back and end views that distinguish overlap from fusion. Mark inferred or hidden landmarks and intentional joins explicitly. Supply a close crop with the cuff in place. Never infer separation from a fingertip count alone.
+
+## Preserve reference intent across runs
+
+Follow [component protection](../tools/README.md#component-protection). Freeze the reference identity, pose, registered scale, comparable views and a public checklist of critical details before construction. Include both sides of openings, containment of inner surfaces, direct attachments, hidden seams and digit gaps. For each detail describe what must remain readable and what must stay concealed. Carry forward approved design intent across fresh runs. Keep evaluator measurements and prior candidate assets private.

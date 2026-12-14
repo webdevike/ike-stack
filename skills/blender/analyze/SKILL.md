@@ -49,3 +49,7 @@ Use the [coverage, visibility and acceptance workflow](../tools/README.md#visibi
 ## Plan hand sections
 
 Use [anatomy.py](../tools/README.md#hand-anatomy) for every eligible extended hand. Match the inventory to both sides independently. Before building, lock the local frame, reference centerlines through joints, digit order, minimum continuous free span for each adjacent pair including thumb/index, and clearance. Set supported proportion limits and cite the source or assumption for each threshold. Check the common span covers the web through the shorter tip. Run coverage.py. For poses outside the tool's scope assign explicit section and visual reviews and record the limitation.
+
+## Lock component requirements
+
+Follow [component protection](../tools/README.md#component-protection). Run constraints.py before geometry. Declare a component, semantic source, hard range and design target for each protected measurement. For small openings measure actual exposed interior separately from surrounding parts in each profile. Pair those tests with visual containment, support contact and rear leakage checks. A visibility floor alone cannot protect shape. Include every reliable contour view. Freeze the baseline digest before a run. In blind trials derive builder targets from the public packet alone and leave historical measurements with the evaluator.

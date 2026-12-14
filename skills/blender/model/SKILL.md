@@ -42,7 +42,7 @@ When the user is benchmarking the skills, follow the [trial protocol](../audit/r
 
 ## Keep improvements through construction
 
-For scripted builds follow the [shared toolkit](../tools/README.md). Drive profiles from registered reference curves. Verify silhouettes at blockout before detailing. Check each assembly in isolation and in context. Use surface_fit on shaped supports and inspect self-crossings at bends and folds. Confirm negative space and partial occlusion per view. Save the first complete build before corrective feedback. Run audit and toolkit check for each locked view on that build and after every revision. Read every regression, including local losses hidden by a better overall score. Preserve the best accepted state of each assembly within this build. Revert harmful edits or record the explicit tradeoff. Stay within the trial budget and freeze the chosen complete candidate. Fresh trials start with new locks derived only from supplied art.
+For scripted builds follow the [shared toolkit](../tools/README.md). Drive profiles from registered reference curves. Verify silhouettes at blockout before detailing. Check each assembly in isolation and in context. Use surface_fit on shaped supports and inspect self-crossings at bends and folds. Confirm negative space and partial occlusion per view. Save the first complete build before corrective feedback. Run audit and toolkit check for each locked view on that build and after every revision. Read every regression, including local losses hidden by a better overall score. Preserve the best accepted state of each assembly within this build. Restore the last verified component after a harmful edit. A documented tradeoff cannot clear a regression. Stay within the trial budget and freeze the chosen complete candidate. Fresh trials start with new locks derived only from supplied art.
 
 ## Require absolute checks on the first assembly
 
@@ -51,3 +51,7 @@ Follow the [coverage, visibility and acceptance workflow](../tools/README.md#vis
 ## Protect the thumb through finishing
 
 Use the locked [anatomy.py profiles](../tools/README.md#hand-anatomy) as construction guides. Give the thumb its own base, direction and clearance from the index. Compare section reports at the first closed hand and after remeshing, smoothing or simplification. Inspect where the first web ends and whether the gap closes again. Repair lost separation in geometry within the trial budget. Keep the original guides and thresholds fixed and repeat the full scan on the final assembly.
+
+## Keep good components
+
+Follow [component protection](../tools/README.md#component-protection). Separate generator modules by assembly with stable interfaces. Use checkpoint.py to capture the first complete build and every subsequent revision including rejected ones. Run promotion.py with the complete local history after each change. Restore the verified assembly into a fresh staging directory if a fix damages another part. Rebuild and test the whole asset including adjacent contacts and hidden surfaces. Never import checkpoints from another trial. A failed final candidate remains a comparison specimen only. Budget exhaustion cannot authorize promotion.
