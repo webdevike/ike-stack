@@ -45,3 +45,7 @@ For scripted builds use the [shared toolkit](../tools/README.md) lock step. Requ
 ## Lock expectations for each view
 
 Use the [coverage, visibility and acceptance workflow](../tools/README.md#visibility-and-acceptance). Map the independent inventory to semantic mesh names. Require a state for each feature in each reference view. Include positive and negative tests, such as a line visible only in profile. Record the mouth opening, teeth and tongue separately when supported. Select pixel floors from readable reference areas at the registered scale. Define critical contacts and clearances. Run coverage.py and inspect the matrix before construction. A missing or ambiguous binding cannot count as a pass. Preserve the plan and lock for visibility.py and acceptance.py.
+
+## Plan hand sections
+
+Use [anatomy.py](../tools/README.md#hand-anatomy) for every eligible extended hand. Match the inventory to both sides independently. Before building, lock the local frame, reference centerlines through joints, digit order, minimum continuous free span for each adjacent pair including thumb/index, and clearance. Set supported proportion limits and cite the source or assumption for each threshold. Check the common span covers the web through the shorter tip. Run coverage.py. For poses outside the tool's scope assign explicit section and visual reviews and record the limitation.

@@ -53,6 +53,18 @@ def issues(plan):
     if not names(inventory):
         return problems+['Missing or duplicate reference inventory']
     features=plan.get('features',{})
+    if 'hands' in plan:
+        from anatomy import validate
+        try:
+            validate(plan['hands'])
+            binding=plan['binding']
+            for name,hand in plan['hands'].items():
+                key=hand['mesh'].removeprefix(binding.get('prefix',''))
+                key=binding.get('aliases',{}).get(key,key)
+                if key not in features.get(name,{}).get('parts',[]):
+                    problems.append(name+' hand must match its visible mesh binding')
+        except (KeyError, TypeError, ValueError, AttributeError) as exc:
+            problems.append('Invalid hand profile '+str(exc))
     for name in sorted(set(inventory)^set(features)):
         problems.append('Inventory and feature map disagree for '+name)
     for name,feature in features.items():

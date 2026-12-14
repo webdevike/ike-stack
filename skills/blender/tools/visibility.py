@@ -25,6 +25,14 @@ def scan(plan_path, model, out, jobs=1):
     write(out/'run.json',dict(model=fingerprint, plan=digest(plan_path)))
     script=Path(__file__).resolve().parents[1]/'audit/scripts/audit.py'
 
+    if 'hands' in plan:
+        # A defect is evidence, not a reason to stop collecting other views.
+        with (out/'anatomy.log').open('x') as log:
+            subprocess.run([os.environ.get('BLENDER','blender'),'--factory-startup','-b',
+                            '--disable-autoexec',model,'--python-exit-code','1','-P',
+                            Path(__file__).resolve().with_name('anatomy.py'),'--',
+                            plan_path,out/'anatomy.json'],stdout=log,stderr=subprocess.STDOUT,check=True)
+
     def sample(angle):
         directory=out/str(angle)
         cfg=out/f'{angle}.json'

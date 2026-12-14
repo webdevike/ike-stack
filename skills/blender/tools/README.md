@@ -76,3 +76,43 @@ python3 tools/acceptance.py plan.json plan.lock.json asset.blend scan reviewed.j
 Only pass exits zero. Fail blocks promotion. Incomplete means missing or invalid evidence. Review means a human or model judgment is outstanding. A CLI exception also blocks promotion. Review cannot override failures. This gate is necessary alongside the separate registered contour, topology, material and regression reviews. If a trial ends before repair, preserve the measured candidate with its actual verdict.
 
 Run `python3 -B tools/test_acceptance.py` and `python3 -B tools/test_toolkit.py` for the synthetic controls.
+
+## Hand anatomy
+
+For extended hands add a top-level `hands` map to the coverage plan. Each key names an inventory feature. Bind one closed, evaluated mesh per hand by its actual Blender object name. Include every digit in adjacent order on each side. This two-digit example illustrates the schema. The numbers are illustrative, not defaults.
+
+```json
+{
+  "hands": {
+    "leftHand": {
+      "mesh": "LeftHand",
+      "origin": [0,0,0],
+      "axes": [[1,0,0],[0,1,0],[0,0,1]],
+      "order": ["thumb","index"],
+      "digits": {
+        "thumb": [[0,0,0],[5,2,0],[10,4,0]],
+        "index": [[0,4,0],[7,6,0],[15,7,0]]
+      },
+      "samples": 96,
+      "min_free": [0.25],
+      "gap": 0,
+      "limits": {"thumb":{"angle":[10,45],"length":[9,13]}}
+    }
+  }
+}
+```
+
+Use world units for the origin and orthonormal world directions for the axes. Mirroring is allowed. Project the world position minus origin onto each axis and multiply by frame.pixels_per_unit to get local guide coordinates. Put at least three interior stations along each digit from base through joints to just inside the tip, strictly increasing along the first axis. Set one minimum fraction per neighboring pair from registered references or documented design intent before locking. Use the same guides at each checkpoint.
+
+anatomy.py slices the shared longitudinal span at 16–1024 evenly spaced midpoints. Both guide centers must fall in unique closed contours. Shared contours, touching contours and clearances below the minimum gap interrupt the free run. Only consecutive clear sections ending at the shorter tip count. Unknown sections require investigation. Check borderline results at higher density in a separate sensitivity run. This samples geometry and can miss bridges narrower than the step.
+
+Optional inclusive limits cover guide length, angle to the first axis and maximum joint bend in degrees, plus mesh width (equivalent circle diameter at 70%) and taper (92% width divided by 70% width). Lengths, widths and gap use local pixel units. Guide metrics describe the supplied paths. Inspect actual joint placement visually. Shared contours can include other digits in the width. Curled poses, intentional contact and separate unjoined parts need dedicated manual sections and review.
+
+Run coverage.py, visibility.py and acceptance.py as above. The scan writes anatomy.json with plan and model hashes, sample states, representative contours and measurements. Missing evidence blocks acceptance and each hand requires visual sign-off. Legacy plans without hands skip this module. Check the reference inventory before trusting them. For a standalone checkpoint use a fresh output path.
+
+```sh
+blender --factory-startup -b --disable-autoexec model.blend --python-exit-code 1 -P anatomy.py -- plan.json report.json
+python3 -B test_anatomy.py
+```
+
+The standalone command collects evidence even when anatomy fails. Read report.status or use acceptance.py for the release decision.

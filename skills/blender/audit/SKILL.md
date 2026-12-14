@@ -45,3 +45,7 @@ For scripted builds run [toolkit check](../tools/README.md) against each current
 ## Enforce the release decision
 
 Run the [coverage, visibility and acceptance workflow](../tools/README.md#visibility-and-acceptance) separately from relative regression checks. Verify inventory completeness against the original art before trusting the coverage lock. Inspect both profiles, all required hidden features, adjacent angle changes and the indicated blocking surfaces. Inspect actual cross sections and oblique views for attachment and volume. Bind visual decisions to the model and plan hashes. Treat missing data as incomplete. A clean change report cannot clear an absolute failure. Require both workflows and completed visual checks before declaring readiness. In frozen trials report any failure and keep the scored bytes unchanged.
+
+## Verify each hand
+
+Reconcile all hands and intended digits with the original art and the [anatomy.py profiles](../tools/README.md#hand-anatomy). Missing eligible hands or pairs make the audit incomplete even on legacy plans. Verify scan/anatomy.json through acceptance.py and report continuous free fraction versus target for every pair. Check thumb/index separately even when every fingertip is visible. Review contour membership, web depth, joints, taper and thumb opposition in palm, back, end and oblique views with the cuff present. Inspect shared sections before interpreting widths. Record unsupported poses for manual section review. Never promote a model on an aggregate peak count.

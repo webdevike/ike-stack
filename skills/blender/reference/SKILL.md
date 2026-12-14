@@ -46,3 +46,7 @@ When scripting is allowed, run the [shared toolkit](../tools/README.md) register
 ## Capture visibility evidence
 
 Use the [coverage, visibility and acceptance workflow](../tools/README.md#visibility-and-acceptance) for scripted builds. Before inspecting geometry list the important features from the art, including openings, internal details and features that should disappear. For each supplied angle record its direction, source, registration and the evidence for visibility or concealment. Distinguish governing views from inferred mirrors. Include explicit review tasks for ambiguous marks and assembled depth. Pass the inventory and views to analyze. A projection conflict in scale does not invalidate a clearly visible expression.
+
+## Record hand intent
+
+For each hand prepare the [anatomy.py inputs](../tools/README.md#hand-anatomy). Identify digits in web order, the thumb base and direction, first web depth, joints, tip order and intended contact. Seek registered palm, back and end views that distinguish overlap from fusion. Mark inferred or hidden landmarks and intentional joins explicitly. Supply a close crop with the cuff in place. Never infer separation from a fingertip count alone.

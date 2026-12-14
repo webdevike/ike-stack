@@ -7,7 +7,7 @@ from toolkit import digest, read, write
 from visibility import evaluate, profile
 
 
-def decide(plan, frames, decisions=None):
+def decide(plan, frames, decisions=None, anatomy=None):
     errors=issues(plan)
     if errors:
         return dict(status='incomplete',errors=errors)
@@ -18,6 +18,20 @@ def decide(plan, frames, decisions=None):
     failures=[]
     incomplete=[]
     tasks=set(plan['reviews'])
+    if 'hands' in plan:
+        for name,hand in plan['hands'].items():
+            evidence=(anatomy or {}).get('hands',{}).get(name)
+            if not evidence:
+                incomplete.append(name+' missing anatomy evidence')
+                continue
+            failures.extend(name+' '+msg for msg in evidence['failures'])
+            incomplete.extend(name+' '+msg for msg in evidence['errors'])
+            pairs=list(zip(hand['order'],hand['order'][1:]))
+            measured=evidence.get('pairs',[])
+            if ([tuple(p['digits']) for p in measured]!=pairs or
+                    any(len(p['samples'])!=hand['samples'] for p in measured)):
+                incomplete.append(name+' incomplete digit coverage')
+            tasks.add('Inspect webbing, thumb placement and joints on '+name)
     for row in rows:
         tag=f"{row['feature']} at {row['angle']}°"
         if row['status']=='incomplete':
@@ -86,7 +100,12 @@ def assess(plan_path,lock,model,scan,review=None):
         if any(answers[k]!=v for k,v in fingerprint.items()):
             raise ValueError('Review belongs to another model or plan')
         decisions=answers['decisions']
-    return dict(**fingerprint,**decide(plan,frames,decisions))
+    anatomy=None
+    if 'hands' in plan and (scan/'anatomy.json').is_file():
+        anatomy=read(scan/'anatomy.json')
+        if any(anatomy[k]!=v for k,v in fingerprint.items()):
+            raise ValueError('Anatomy evidence belongs to another model or plan')
+    return dict(**fingerprint,**decide(plan,frames,decisions,anatomy))
 
 
 def main():

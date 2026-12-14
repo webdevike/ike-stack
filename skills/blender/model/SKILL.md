@@ -47,3 +47,7 @@ For scripted builds follow the [shared toolkit](../tools/README.md). Drive profi
 ## Require absolute checks on the first assembly
 
 Follow the [coverage, visibility and acceptance workflow](../tools/README.md#visibility-and-acceptance). Verify the coverage lock before building. Run visibility.py and acceptance.py on the first complete candidate and after changes before promotion. Fix absolute failures even if unchanged since the first build. Use blocker counts to locate the covering surfaces. Inspect the assembly from adjacent angles and check cross sections around recesses before changing depth. Recheck other views after each repair. Preserve the initial candidate. In a budgeted trial freeze and label outstanding failures when the budget ends. In production keep repairing within scope. Do not declare acceptance on a failed, incomplete or pending review.
+
+## Protect the thumb through finishing
+
+Use the locked [anatomy.py profiles](../tools/README.md#hand-anatomy) as construction guides. Give the thumb its own base, direction and clearance from the index. Compare section reports at the first closed hand and after remeshing, smoothing or simplification. Inspect where the first web ends and whether the gap closes again. Repair lost separation in geometry within the trial budget. Keep the original guides and thresholds fixed and repeat the full scan on the final assembly.
