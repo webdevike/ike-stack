@@ -1,14 +1,14 @@
 ---
-name: blender-modeling
-description: Create or revise editable Blender characters, props and accessories from references. Use for the complete modeling cycle from component planning to construction, assembly, visual checks and refinement. Standalone inspection belongs to blender-reference-audit.
+name: model
+description: Create or revise editable Blender characters, props and accessories from references. Use for the complete modeling cycle from component planning to construction, assembly, visual checks and refinement. Standalone inspection belongs to audit.
 ---
 
-# Blender modeling
+# Model
 
 ## Prepare the build
 
 - Honor the user's tool choice, target style, pose, intended use and preservation requirements. Inspect the existing scene, units, axes, collection names and bounding boxes. For comparisons, position the new collection beyond the previous bounds with a visible gap and a shared ground plane.
-- Use `skill://blender-reference-analysis` for reference images. Load the previous profile and unresolved issues. Keep the complete requested asset in scope when working on a detail.
+- Use `skill://analyze` for reference images. Load the previous profile and unresolved issues. Keep the complete requested asset in scope when working on a detail.
 - Use one movable root per version, a collection per meaningful assembly and stable names for editable parts. Give articulated pieces sensible pivots. Keep geometry in local coordinates and apply placement once at the parent.
 
 ## Construct each assembly
@@ -24,6 +24,6 @@ description: Create or revise editable Blender characters, props and accessories
 
 Run procedural builds in a fresh Blender process with explicit imports. Reopen the saved asset independently. For UI-only work, inspect the live geometry and save according to the user's instructions.
 
-Run `skill://blender-reference-audit` on the assembled version. Compare against the reference and previous run. Fix confirmed defects within scope, then rerun the full checks after neighboring geometry changes. For example, moving the brim can hide a star even when every star remains attached. Preserve prior measurements and record any new acceptance test.
+Run `skill://audit` on the assembled version. Compare against the reference and previous run. Fix confirmed defects within scope, then rerun the full checks after neighboring geometry changes. For example, moving the brim can hide a star even when every star remains attached. Preserve prior measurements and record any new acceptance test.
 
 Deliver the editable asset and evidence of the checks. Distinguish a visual prototype from a rigged game asset. State which views, topology, materials or rigging remain unverified.

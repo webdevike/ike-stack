@@ -1,5 +1,5 @@
 {
-  "skill": "blender-reference-analysis",
+  "skill": "analyze",
   "fires": [
     "Break these front and side drawings into Blender components and dimensions.",
     "Before modeling this character, work out how the belt and pouch fit together.",

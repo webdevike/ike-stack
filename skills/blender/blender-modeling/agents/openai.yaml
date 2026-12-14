@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Modeling"
-  short_description: "Build and refine editable models from reference images"
-  default_prompt: "Use $blender-modeling to build this editable asset in Blender and verify it against the references."

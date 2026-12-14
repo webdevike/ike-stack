@@ -1,5 +1,5 @@
 {
-  "skill": "blender-reference-audit",
+  "skill": "audit",
   "fires": [
     "Check whether the new brim hides any stars in the reference view.",
     "Did the nose detach in this Blender revision?",

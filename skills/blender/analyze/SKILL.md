@@ -1,9 +1,9 @@
 ---
-name: blender-reference-analysis
+name: analyze
 description: Analyze one or more concept images for Blender modeling. Use to identify the asset and its parts, register views, estimate proportions, and prepare measurable targets for a new build or revision.
 ---
 
-# Blender reference analysis
+# Analyze
 
 Produce a component plan and a reference profile that the builder and reviewer can reuse. For an analysis-only request, stop at the plan and measurements.
 
@@ -22,8 +22,8 @@ Produce a component plan and a reference profile that the builder and reviewer c
 
 ## Hand off the evidence
 
-Use the [audit profile format](../blender-reference-audit/references/audit.md) if the audit skill is present. Keep measurements in the project, outside the skill. For a front orthographic view looking along +Y, pixel coordinates (u, v) map to local X = (u - anchorX) / pixels_per_unit and Z = (anchorY - v) / pixels_per_unit. Choose the anchor from a stable landmark such as the floor under the centerline. Verify registration against a third landmark.
+Use the [audit profile format](../audit/references/audit.md) if the audit skill is present. Keep measurements in the project, outside the skill. For a front orthographic view looking along +Y, pixel coordinates (u, v) map to local X = (u - anchorX) / pixels_per_unit and Z = (anchorY - v) / pixels_per_unit. Choose the anchor from a stable landmark such as the floor under the centerline. Verify registration against a third landmark.
 
 Record visible boxes separately from inferred full dimensions. Sample edges at multiple positions along curves. For important motifs, preserve projected masks and tip locations. Inspect any color segmentation at material boundaries. Define expected contacts, forbidden crossings, visibility thresholds and diagnostic views before seeing the new model. Carry previous targets forward by semantic name.
 
-For a construction request, pass the component plan and profile to `skill://blender-modeling`. Include an explicit list of geometry that must remain unchanged.
+For a construction request, pass the component plan and profile to `skill://model`. Include an explicit list of geometry that must remain unchanged.

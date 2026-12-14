@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Reference Analysis"
-  short_description: "Map reference images to editable parts and measurements"
-  default_prompt: "Use $blender-reference-analysis to decompose these images into parts and prepare a Blender reference profile."

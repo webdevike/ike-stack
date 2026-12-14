@@ -1,9 +1,9 @@
 ---
-name: blender-reference-audit
+name: audit
 description: Inspect assembled Blender assets for clipping, detached parts, occlusion and silhouette drift. Use for model reviews, post-build checks and comparisons with references or earlier versions.
 ---
 
-# Blender reference audit
+# Audit
 
 Use this workflow for asset creation and revision as well as explicit checks. Respect the scope of the current request. During an audit preserve the source mesh and live scene. During modeling use the findings to refine and check again.
 
